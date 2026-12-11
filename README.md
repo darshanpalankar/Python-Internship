@@ -1,10 +1,10 @@
 # Python Internship Repository
 
-A collection of Python scripts, backend mini-projects, problem-solving exercises, and learning notes built during my Python internship journey.
+A collection of Python scripts, mini-programs, basic exercises, and learning notes built during my Python internship journey.
 
 ## Overview
 
-This repository tracks hands-on work in Python programming, backend fundamentals, APIs, data handling, and practical utilities. Each module or weekly task documents core concepts, implementation details, and outputs for clear review.
+This repository tracks hands-on work in Python programming, and practical utilities. Each module or weekly task documents core concepts, implementation details, and outputs for clear review.
 
 ## Weekly Progress
 
