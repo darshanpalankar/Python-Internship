@@ -22,19 +22,20 @@ percentage = (total_marks_obtained / total_marks) * 100
 
 # Displays the Total Marks and Percentage
 print("\nTotal Marks : ", total_marks_obtained)
-print("Percentage : ", percentage)
+print(f"Percentage : {percentage:.2f}%")
 
 
 # Conditions to Check the Grade
 if percentage >= 85:
-  print("Grade : A")
-elif percentage >= 75 and percentage < 85:
-  print("Grade : B")
-elif percentage >= 65 and percentage < 75:
-  print("Grade : C")
-elif percentage >= 55 and percentage < 65:
-  print("Grade : D")
+    print("Grade : A")
+elif percentage >= 75:
+    print("Grade : B")
+elif percentage >= 65:
+    print("Grade : C")
+elif percentage >= 35:
+    print("Grade : D")
 elif percentage < 35:
-  print("Fail")
+    print("Fail")
 else:
-  print("Error : Something Went Wrong!")
+    print("Error : Something Went Wrong!")
+
