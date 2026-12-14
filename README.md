@@ -19,6 +19,7 @@ This repository tracks hands-on work in Python programming, and practical utilit
 ### Week 2: Loops & Lists
 - **Concepts Covered:** Loops in Python (`for`, `while`) & List in Python, List Methods.
 - **Reference:** [Official Python Website Chapter - 5](https://docs.python.org/3/tutorial/datastructures.html)
+- **Google Collab:** (https://colab.research.google.com/drive/1lqUkXOmCatQ5VfDlw9BDHD4ErZA0bSPH?usp=sharing)
 - **Tasks:**
   1. **Multiplication Table Program:** Write a program that prints the multiplication table of any number the user enters, using a for loop.
   2. **Student Marks Analyzer:** Store the names and marks of 10 students in lists and print the topper, the lowest scorer, the class average and how many students scored above average.
