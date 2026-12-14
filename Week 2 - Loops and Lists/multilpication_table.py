@@ -1,6 +1,6 @@
 """
-Write a program that prints the multiplication table of any number 
-the user enters, using a for loop.
+Write a program that prints the multiplication table 
+of any number the user enters, using a for loop.
 """
 
 number = int(input("Enter a number : "))
